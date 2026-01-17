@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    /* Styling to match your Cyber-Tech / GPU theme */
+    .help-section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+      padding-bottom: 80px;
+    }
+
+    .help-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    /* 2026-style search bar */
+    .search-container {
+      position: relative;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+
+    .search-container input {
+      width: 100%;
+      padding: 15px 25px;
+      background: rgba(22, 27, 34, 0.8);
+      border: 1px solid #30363d;
+      border-radius: 30px;
+      color: white;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .search-container input:focus {
+      border-color: #04AA6D;
+    }
+
+    /* Support Cards Grid */
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .support-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .support-card:hover {
+      border-color: #04AA6D;
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(4, 170, 109, 0.1);
+    }
+
+    .icon {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    .support-card h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .support-card p {
+      color: #8b949e;
+      font-size: 0.85rem;
+      line-height: 1.4;
+    }
+
+    /* Status Indicator */
+    .system-status {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 8px 15px;
+      background: rgba(4, 170, 109, 0.1);
+      border-radius: 20px;
+      font-size: 0.8rem;
+      color: #04AA6D;
+      font-weight: bold;
+    }
+
+    .status-dot {
+      height: 8px;
+      width: 8px;
+      background-color: #04AA6D;
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 5px;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="help-section">
+    <div class="help-header">
+      <h2 style="color: #fff;">How can we assist your ML workflow?</h2>
+      <div class="search-container">
+        <input type="text" placeholder="Search for GPU drivers, ML frameworks, or API docs...">
+      </div>
+      <div class="system-status">
+        <span class="status-dot"></span> All GPU Clusters Operational (100% Core Health)
+      </div>
+    </div>
+
+    <div class="support-grid">
+      <!-- Hardware Help -->
+      <div class="support-card">
+        <span class="icon">🔌</span>
+        <h4>Hardware Setup</h4>
+        <p>Configuring NVIDIA Blackwell or AMD Instinct clusters for your environment.</p>
+      </div>
+
+      <!-- Code Help -->
+      <div class="support-card">
+        <span class="icon">💻</span>
+        <h4>Code & Drivers</h4>
+        <p>Troubleshooting CUDA 13.x, ROCm, and specialized ML libraries.</p>
+      </div>
+
+      <!-- Billing Help -->
+      <div class="support-card">
+        <span class="icon">💳</span>
+        <h4>Account & Billing</h4>
+        <p>Manage your per-second compute credits and enterprise licenses.</p>
+      </div>
+
+      <!-- Community Help -->
+      <div class="support-card">
+        <span class="icon">👥</span>
+        <h4>ML Community</h4>
+        <p>Join 50k+ researchers sharing model weights and training logs.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

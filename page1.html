@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    /* 1. Global Tech Theme */
+    body {
+      background-color: #0d1117; /* Deep midnight background */
+      color: #e6edf3;
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      line-height: 1.6;
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    /* 2. Glowing Title */
+    .about-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .about-header h2 {
+      font-size: 3rem;
+      color: #04AA6D; /* Your signature green */
+      text-shadow: 0 0 20px rgba(4, 170, 109, 0.4);
+      letter-spacing: -1px;
+    }
+
+    /* 3. The Tech Grid (Bento Style) */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 16px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #04AA6D;
+      background: rgba(4, 170, 109, 0.02);
+    }
+
+    .card h3 {
+      color: #04AA6D;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* 4. Stats Highlight Bar */
+    .stats-bar {
+      display: flex;
+      justify-content: space-around;
+      background: #161b22;
+      padding: 20px;
+      border-radius: 12px;
+      margin-top: 40px;
+      border-left: 4px solid #04AA6D;
+    }
+
+    .stat-item b { font-size: 1.2rem; color: white; }
+    .stat-item span { display: block; font-size: 0.8rem; color: #8b949e; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+
+  <section class="about-section">
+    <div class="about-header">
+      <h2>Powering 2026 Intelligence</h2>
+      <p>We bridge the gap between raw GPU silicon and advanced Machine Learning breakthroughs.</p>
+    </div>
+
+    <div class="tech-grid">
+      <!-- GPU Focus -->
+      <div class="card">
+        <h3>⚡ Parallel Compute</h3>
+        <p>Utilizing the massive core counts of 2026 architectures like <b>NVIDIA Blackwell</b> to accelerate tensor operations by up to 30x compared to legacy hardware.</p>
+      </div>
+
+      <!-- ML Focus -->
+      <div class="card">
+        <h3>🤖 Intelligent Training</h3>
+        <p>Optimizing pipelines for trillion-parameter models. We focus on <b>VRAM management</b> and high-speed interconnects to keep your ML models running at peak efficiency.</p>
+      </div>
+    </div>
+
+    <!-- Live 2026 Hardware Stats -->
+    <div class="stats-bar">
+      <div class="stat-item">
+        <b>192GB HBM3</b>
+        <span>Max VRAM Density</span>
+      </div>
+      <div class="stat-item">
+        <b>20 PFLOPS</b>
+        <span>FP8 Compute Power</span>
+      </div>
+      <div class="stat-item">
+        <b>< 1ms</b>
+        <span>Inference Latency</span>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

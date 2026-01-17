@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    /* Styling to match your previous Cyber-Tech theme */
+    .course-section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .course-title {
+      color: #04AA6D;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      border-left: 5px solid #04AA6D;
+      padding-left: 15px;
+    }
+
+    .module-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .step-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Numbering for the steps */
+    .step-number {
+      position: absolute;
+      top: -10px;
+      right: 10px;
+      font-size: 4rem;
+      color: rgba(4, 170, 109, 0.1);
+      font-weight: bold;
+    }
+
+    .step-card h4 {
+      color: #fff;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .step-card p {
+      color: #8b949e;
+      font-size: 0.95rem;
+    }
+
+    .code-snippet {
+      background: #0d1117;
+      color: #d1d5db;
+      padding: 10px;
+      border-radius: 6px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.85rem;
+      margin-top: 15px;
+      border: 1px solid #30363d;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="course-section">
+    <h3 class="course-title">ML Foundation Course</h3>
+    
+    <div class="module-container">
+      
+      <!-- Step 1 -->
+      <div class="step-card">
+        <div class="step-number">01</div>
+        <h4>Data Preparation</h4>
+        <p>Before the GPU can work, data must be cleaned and "tokenized." In 2026, we use massive datasets to feed neural networks.</p>
+        <div class="code-snippet">data.clean() -> tensors</div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-card">
+        <div class="step-number">02</div>
+        <h4>Model Training</h4>
+        <p>This is where the GPU shines. The model "learns" by adjusting weights through billions of matrix multiplications.</p>
+        <div class="code-snippet">model.fit(GPU_acceleration)</div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-card">
+        <div class="step-number">03</div>
+        <h4>Inference</h4>
+        <p>The trained model is deployed to give answers. Efficient 2026 inference uses 4-bit quantization to run faster on less VRAM.</p>
+        <div class="code-snippet">model.predict(input_data)</div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
